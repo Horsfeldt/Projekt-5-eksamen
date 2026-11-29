@@ -40,3 +40,23 @@
   box-sizing: border-box;
   line-height: 1.5;
 }
+
+<!-- se appen i brug -->
+
+.seAppenIBrug {
+width: 100%;
+height: auto;
+display: flex;
+
+}
+
+.overtekst h2{
+ width auto;
+ height: auto;
+
+}
+
+.telefon {
+  width: 50%;
+  height: 500px;
+}
