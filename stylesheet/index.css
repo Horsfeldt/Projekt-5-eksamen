@@ -62,7 +62,6 @@ header {
 }
 
 .navbar {
-  position: sticky;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -95,6 +94,32 @@ header {
   display: flex;
   gap: 10px;
   flex-direction: column;
+}
+
+
+.faq{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.spgboks{
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  width: 100%;
+  height: 75px;
+  background-color: #F3F6F9;
+}
+
+.spgboks p{
+  width: 80%;
+  height: auto;   
 }
 
 footer {
