@@ -41,6 +41,77 @@
   line-height: 1.5;
 }
 
+/* se appen i brug */
+
+.seAppenIBrug {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.overtekst {
+  width: 100%;
+  height: auto;
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+.overtekst h2 {
+  margin: 15px 0px 10px 0px;
+}
+
+.toKolonner {
+  width: 100%;
+  display: flex;
+  gap: 5px;
+}
+
+.venstreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.hoejreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+}
+
+.tekstMedIkon {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 24px;
+  margin-right: 10px;
+}
+
+.lilleIkon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.downloadApp {
+color: #fff;
+  background-color: #2F80ED;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 200px;
+  height: 45px;
+  margin: 10px 0px 20px 0px;
+}
+
+.venstreKolonne img {
+  width: 90%;
+  object-fit: contain;
+}
 .KlinikNaerDig {
   padding: 40px 20px 48px;
   background-color: #f3f6f9;
