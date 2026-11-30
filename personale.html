@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Klinikpersonale</title>
+    <script src="js/faq.js" defer> </script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css"
@@ -152,32 +153,41 @@
         </ul>
       </section>
 
-      <div class="faq">
-            <div class="spgboks">
-              <p>Hvordan hjælper jeg en patient med at downloade, oprette en bruger og logge ind i SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Hvordan fungerer SelfBacks individuelle tilpasning af øvelser og anbefalinger til patienten?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Hvad skal jeg gøre, hvis en patient har tekniske problemer eller ikke kan finde rundt i appen?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Hvordan kan jeg bedst motivere en patient, der har svært ved at fastholde brugen af SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
+     <div class="faq">
+              <div class="spgBoks" onclick="visSvar('svar1')">
+                <p><strong>Hvordan hjælper jeg en patient med at downloade, oprette en bruger og logge ind i SelfBack?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar1">Hjælp patienten med at downloade SelfBack fra App Store eller Google Play. Vejled derefter patienten i at oprette en bruger, følge anvisningerne i appen og udfylde de indledende spørgsmål. Eller henvis dem til patientsiden under “hvem er du” på selfback.app.</p>
 
-            <div class="spgboks">
-              <p>Hvilken rolle har jeg som klinikpersonale i patientens brug af SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-          </div>
+
+              <div class="spgBoks" onclick="visSvar('svar2')">
+                <p><strong>Hvordan fungerer SelfBacks individuelle tilpasning af øvelser og anbefalinger til patienten?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar2">SelfBack udarbejder en personlig plan på baggrund af patientens oplysninger om smerter, funktionsniveau og fysisk aktivitet. Planen tilpasses løbende ud fra patientens tilbagemeldinger og udvikling. Patienten kan også selv angive hvor meget tid de har hver dag til at lave øvelserne.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar3')">
+                <p><strong>Hvad skal jeg gøre, hvis en patient har tekniske problemer eller ikke kan finde rundt i appen?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar3">Hjælp patienten med at navigere i appens grundlæggende funktioner eller henvis dem til patientsiden under “hvem er du” på selfback.app. Ved tekniske problemer, som I ikke selv kan løse, kan patienten henvises til SelfBacks support.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar4')">
+                <p><strong>Hvordan kan jeg bedst motivere en patient, der har svært ved at fastholde brugen af SelfBack?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar4">Hjælp patienten med at sætte realistiske mål og integrere øvelserne i hverdagens rutiner. Følg op på patientens fremskridt ved konsultationerne, anerkend indsatsen, og tal om eventuelle barrierer for brugen af appen. Mind dem om at de kan forlænge brugen af SelfBack ved at få fornyet recepten.</p>
+            
+
+              <div class="spgBoks" onclick="visSvar('svar5')">
+                <p><strong>Hvad gør jeg, hvis patienten får flere smerter?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar5">Foretag en sundhedsfaglig vurdering af patientens smerter og behov for tilpasning af øvelserne. Ved betydelig forværring eller tegn på røde flag skal patienten vurderes nærmere, inden brugen af SelfBack fortsættes.</p>
+              </div>
 
 
 
