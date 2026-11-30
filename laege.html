@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Læge</title>
+    <script src="js/faq.js" defer> </script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css"
@@ -187,34 +188,43 @@
           Der kan også henvises til klinikpersonalet i receptionen ellers udleveres en flyer.
         </p>
       </div>
-
-      <div class="faq">
-            <div class="spgboks">
-              <p>Hvilke patienter er egnede til SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Hvordan henviser jeg en patient til SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Er der særlige kriterier, patienten skal opfylde for at blive henvist?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-            
-            <div class="spgboks">
-              <p>Hvad skal jeg informere patienten om inden henvisning?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
-
-            <div class="spgboks">
-              <p>Hvordan følger jeg op på patientens forløb med SelfBack?</p>
-              <img src="img/arrow.png" alt="pil">
-            </div>
           </div>
 
+          <div class="faq">
+              <div class="spgBoks" onclick="visSvar('svar1')">
+                <p><strong>Hvilke patienter er egnede til SelfBack?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar1"> SelfBack er egnet til voksne over 18 år med kortvarige eller længerevarende uspecifikke lænderygsmerter, som ønsker støtte til selv at håndtere deres smerter og forbedre deres fysiske funktionsevne.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar2')">
+                <p><strong>Hvordan henviser jeg en patient til SelfBack?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar2">Efter en sundhedsfaglig vurdering kan du henvise patienten gennem klinikkens henvisningsløsning til SelfBack. Herefter kan der henvises til patientsiden på hjemmesiden, så de kan komme i gang med brug af appen.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar3')">
+                <p><strong>Er der særlige kriterier, patienten skal opfylde for at blive henvist?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar3">Patienten skal være fyldt 18 år og have uspecifikke lænderygsmerter uden tegn på alvorlig underliggende sygdom eller røde flag. Patienten skal desuden have adgang til en smartphone eller anden form for gadget (ipad etc.) og være i stand til at anvende den.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar4')">
+                <p><strong>Hvad skal jeg informere patienten om inden henvisning?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar4">Informér patienten om appens formål, funktioner og forventede udbytte. Forklar, at SelfBack fungerer som et supplement til den eksisterende behandling, og at regelmæssig brug og aktiv deltagelse er vigtigt for forløbet.</p>
+            
+
+              <div class="spgBoks" onclick="visSvar('svar5')">
+                <p><strong>Hvordan følger jeg op på patientens forløb med SelfBack?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar5">Med patientens tilladelse kan du følge patientens fremskridt gennem SelfBacks sikre webportal. Ved efterfølgende konsultationer kan I sammen evaluere patientens udvikling, smerter og eventuelle udfordringer.</p>
+              </div>
 
     </main>
 
