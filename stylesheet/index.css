@@ -240,8 +240,11 @@ footer p {
   background-color: #2f80ed;
   color: #ffffff;
   border: none;
-  border-radius: 4px;
+  border-radius: 7px;
   width: 30%;
   height: 30px;
   margin: 0 auto;
+  font-family: "open sans", sans-serif;
+  font-weight: bold;
+  
 }
