@@ -137,7 +137,7 @@
 .faq {
   with: 100%;
   box-sizing: border-box;
-  padding: 30px 0;
+  padding: 40px 0 30px;
   backround-color: #ffffff;
   gap: 0;
 }
@@ -148,7 +148,7 @@
 }
 
 .spgBoks {
-  display:flex;
+  display: flex;
   justify-content: space-between;
   align-items: center;
   backround-color: #f3f6f9;
@@ -156,6 +156,7 @@
   margin-top: 8px;
   box-sizing: border-box;
   cursor: pointer;
+  gap: 10px;
 }
 
 .faq .spgBoks {
@@ -167,7 +168,7 @@
 }
 
 .svar {
-  display : none;
+  display: none;
   padding: 15px 20px;
 }
 
