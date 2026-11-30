@@ -38,6 +38,10 @@
   height: auto;
 }
 
+.main-content a{
+  text-decoration: none;
+}
+
 
 .main-content h2 {
   margin-bottom: 15px;

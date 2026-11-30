@@ -161,3 +161,31 @@ footer p {
   row-gap: 15px;
   margin-bottom: 50px;
 }
+
+.faq{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  MARGIN-TOP: 20PX;
+}
+
+.spgboks{
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  width: 100%;
+  height: 75px;
+  background-color: #F3F6F9;
+}
+
+.spgboks p{
+  width: 75%;
+  height: auto; 
+  margin-right: 10px;  
+}
+
