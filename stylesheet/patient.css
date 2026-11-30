@@ -162,6 +162,8 @@ color: #fff;
   text-decoration: none;
   color: white;
 }
+
+
 .trinForTrin{
   margin-top: 20px;
   display: flex;
@@ -185,17 +187,14 @@ color: #fff;
 
 .trinBoks h2{
   color:#ffffff;
-  display: flex;
-  justify-content: center;
   text-align: center;
 }
 
 
 .guideIndhold{
   display: flex;
-  flex-direction: column;
-  justify-content: center;  
   align-items: center;
+  justify-content: center;
   background-color: #FFFFFF;
   min-width: 85%;
   max-width: 85%;
@@ -206,25 +205,30 @@ color: #fff;
   border:none; 
 }
 
-
-.guideIndhold p{
-  width: 80%;
-  height: auto;
+.slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  margin-bottom: 20px;
-  margin: 20px 20px;
+  width: 100%;
 }
 
-.begyndBtn{
+.guideBtn {
   display: flex;
   justify-content: center;
   align-items: center;
   background-color: #2F80ED;
   color: #ffffff;
   width: 100px;
-  height: 40px;
+  height: 50px;
   border-radius: 5px;
   border: none;
+  margin: 10px auto;
+}
+
+.guideBtn p{
+  color: #ffffff;
 }
 
 .guideKnapper{
@@ -248,24 +252,6 @@ color: #fff;
   border: none;
 }
 
-.slide {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  text-align: center;
-}
-
-.slide.active {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.guideKnapper {
-    display: flex;
-}
 
 .guidebtn {
     cursor: pointer;
