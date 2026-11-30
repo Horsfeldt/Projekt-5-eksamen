@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Patient</title>
+    <script src="js/index.js" defer></script>
     <script src="js/faq.js" defer> </script>
     <link
       rel="stylesheet"
@@ -26,7 +27,22 @@
       </div>
 
       <nav class="navbar">
-        <i class="las la-bars"></i>
+        <button
+          class="menu-toggle"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="burgermenu"
+          onclick="myFunction()"
+        >
+          <i class="las la-bars" aria-hidden="true"></i>
+        </button>
+        <div class="burgermenu" id="burgermenu">
+          <a href="https://selfback.app/">Selfback-appen</a>
+          <a href="https://selfback.app/forsikringsudbydere">Forsikringsudbydere</a>
+          <a href="https://selfback.app/klinikere">klinikere</a>
+          <a href="https://selfback.app/kommuner">kommuner</a>
+          <button class="burgerKnap">Kontakt</button>
+        </div>
         <img class="logoSelfBack" src="img/darklogo_SelfBack.png" alt="logo" />
         <img class="flag" src="img/flagDk.webp" alt="dansk flag" />
       </nav>
