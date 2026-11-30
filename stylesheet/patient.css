@@ -164,6 +164,7 @@
   text-decoration: none;
   color: white;
 }
+
 .trinForTrin {
   margin-top: 20px;
   display: flex;
@@ -176,6 +177,8 @@
 
 .trinBoks {
   flex-direction: column;
+  display:flex;
+  justify-content: center;
   display: flex;
   width: 90%;
   height: 500px;
@@ -184,48 +187,48 @@
   gap: 5px;
 }
 
-.trinBoks h2 {
-  color: #ffffff;
-  display: flex;
-  justify-content: center;
-  text-align: center;
-}
+.trinBoks h2{
+  color:#ffffff;
+
 
 .guideIndhold {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  background-color: #ffffff;
-  width: 85%;
-  height: auto;
-  gap: 20px;
+  justify-content: center;
+  background-color: #FFFFFF;
+  min-width: 85%;
+  max-width: 85%;
+  min-height: 50%;
+  max-height: 50%;
+  gap: 20px; 
   border-radius: 5px;
   border: none;
 }
 
-.guideIndhold p .side1 {
+.slide {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-}
-
-.guideIndhold p {
-  width: 80%;
-  height: auto;
+  align-items: center;
   text-align: center;
-  margin-bottom: 20px;
-  margin: 20px 20px;
+  width: 100%;
 }
 
-.begyndBtn {
-  background-color: #2f80ed;
+.guideBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2F80ED;
   color: #ffffff;
   width: 100px;
-  height: 40px;
+  height: 50px;
   border-radius: 5px;
   border: none;
+  margin: 10px auto;
+}
+
+.guideBtn p{
+  color: #ffffff;
 }
 
 .guideKnapper {
@@ -249,6 +252,19 @@
   border: none;
 }
 
+
+.guidebtn {
+    cursor: pointer;
+}
+
+.progressBar {
+    width: 85%;
+    height: 35px;
+}
+
+.slideNummer{
+  color: #ffffff;
+}
 .faq {
   with: 100%;
   box-sizing: border-box;
