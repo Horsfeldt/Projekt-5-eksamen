@@ -97,8 +97,8 @@
 }
 
 .downloadApp {
-color: #fff;
-  background-color: #2F80ED;
+  color: #fff;
+  background-color: #2f80ed;
   border: none;
   font-size: 16px;
   cursor: pointer;
@@ -141,7 +141,9 @@ color: #fff;
 
 .FindKlinikKnap {
   background-color: #2169c4;
-  font-family: open sans, sans-serif;
+  font-family:
+    open sans,
+    sans-serif;
   color: white;
   padding: 12px 20px;
   border-radius: 6px;
@@ -162,7 +164,7 @@ color: #fff;
   text-decoration: none;
   color: white;
 }
-.trinForTrin{
+.trinForTrin {
   margin-top: 20px;
   display: flex;
   justify-content: center;
@@ -172,38 +174,37 @@ color: #fff;
   margin-bottom: 20px;
 }
 
-.trinBoks{
+.trinBoks {
   flex-direction: column;
-  display:flex;
+  display: flex;
   width: 90%;
   height: 500px;
-  background-color: #23537B;
+  background-color: #23537b;
   align-items: center;
   gap: 5px;
 }
 
-.trinBoks h2{
-  color:#ffffff;
+.trinBoks h2 {
+  color: #ffffff;
   display: flex;
   justify-content: center;
   text-align: center;
 }
 
-
-.guideIndhold{
+.guideIndhold {
   display: flex;
   flex-direction: column;
-  justify-content: center;  
+  justify-content: center;
   align-items: center;
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   width: 85%;
   height: auto;
-  gap: 20px; 
+  gap: 20px;
   border-radius: 5px;
-  border:none; 
+  border: none;
 }
 
-.guideIndhold p{
+.guideIndhold p {
   width: 80%;
   height: auto;
   text-align: center;
@@ -211,8 +212,8 @@ color: #fff;
   margin: 20px 20px;
 }
 
-.begyndBtn{
-  background-color: #2F80ED;
+.begyndBtn {
+  background-color: #2f80ed;
   color: #ffffff;
   width: 100px;
   height: 40px;
@@ -220,7 +221,7 @@ color: #fff;
   border: none;
 }
 
-.guideKnapper{
+.guideKnapper {
   display: flex;
   margin-top: 20px;
   gap: 160px;
@@ -231,17 +232,17 @@ color: #fff;
   margin-bottom: 20px;
 }
 
-.guidebtn{
+.guidebtn {
   justify-content: space-between;
   width: 70px;
   height: auto;
-  background-color: #2F80ED;
+  background-color: #2f80ed;
   padding: 5px;
   border-radius: 5px;
   border: none;
 }
 
-.faq{
+.faq {
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -252,16 +253,86 @@ color: #fff;
   margin-bottom: 20px;
 }
 
-.spgboks{
+.spgboks {
   display: flex;
   justify-content: center;
-  align-items: center;  
+  align-items: center;
   width: 100%;
   height: 75px;
-  background-color: #F3F6F9;
+  background-color: #f3f6f9;
 }
 
-.spgboks p{
+.spgboks p {
   width: 80%;
-  height: auto;   
+  height: auto;
+}
+
+#popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+#popup .popup-boks {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  width: 80%;
+  max-width: 400px;
+  height: fit-content;
+  padding: 30px;
+  box-sizing: border-box;
+  background-color: #eef0f3;
+  text-align: center;
+}
+
+#popup img {
+  max-width: 100%;
+  height: auto;
+}
+
+#popup .downloadIkon {
+  width: 80px;
+  margin-bottom: 30px;
+}
+
+#popup .stjerner {
+  width: 150px;
+  vertical-align: middle;
+}
+
+#popup .rating {
+  position: relative;
+  top: 1px;
+}
+
+#popup .butik {
+  width: 125px;
+  margin-top: 10px;
+}
+
+#popup h2 {
+  font-size: 24px;
+}
+
+#popup p {
+  font-size: 16px;
+  margin: 0px;
+}
+
+#popup a {
+  text-decoration: none;
+}
+
+html,
+body {
+  overflow-x: hidden;
 }
