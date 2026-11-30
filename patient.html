@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Patient</title>
     <script src="js/faq.js" defer> </script>
+    <script src="js/trinForTrin.js" defer></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css"
@@ -114,34 +115,76 @@
         <a class="FindKlinikKnap" href="https://selfback.app/find-klinik">Find klinik her</a>
       </div>
 
-          <div class="trinForTrin">
-            <div class="trinBoks">
-              <h2>Kom i gang med at bruge SelfBack trin for trin</h2>
+         
+<div class="trinForTrin">
+  <div class="trinBoks">
 
-              <progress class="progressBar" value="0" max="100">0%</progress>
+    <h2>Kom i gang med at bruge SelfBack trin for trin</h2>
 
-              <p> temp indhold</p>
+    <progress class="progressBar" value="0" max="100"></progress>
 
-              <div class="guideIndhold">
-                <div class="side1">
-                  <p>Åben SelfBack på din telefon og tryk herefter på knappen</p>
-                  <button class="begyndBtn">Begynd</button>
-                  <p>For at komme igang på med at bruge SelfBack</p>
-               </div>
+    <p class="slideNummer"></p>
 
+    <div class="guideIndhold">
 
+      <div class="slide">
+        <p>Åbn SelfBack på din telefon og tryk herefter på knappen</p>
 
-              </div>
+          <div class="begyndBtn">
+            <p>Begynd</p>
+          </div>
 
+        <p>For at komme i gang med at bruge SelfBack</p>
+      </div>
 
+      <div class="slide">
+        <p>Download SelfBack på din telefon</p>
+      </div>
 
+      <div class="slide">
+        <p>Vælg din region og tryk (fortsæt)</p>
+      </div>
 
-              <div class="guideKnapper">
-                <button class="guidebtn"><img src="img/hvidPilVenstre.png" alt="Tilbage"></button>
-                <button class="guidebtn"><img src="img/hvidPilHøjre.png" alt="Næste"></button>
-              </div>
+      <div class="slide">
+        <p>Indtast dit telefonnummer, bekræft at du har læst vilkår og betingelser, og tryk (næste)</p>
+      </div>
 
+      <div class="slide">
+        <p>Indtast den 6-cifrede kode, du modtager på SMS</p>
+      </div>
 
+      <div class="slide">
+        <p>Nu er du ankommet til forsiden. Scroll ned i bunden til afsnittet "Aktiver din SelfBack-konto", og tryk på (kom godt i gang)</p>
+      </div>
+
+      <div class="slide">
+        <p>Hvis du er blevet henvist gennem lægen og har fået en aktiveringskode, skal du trykke på "Jeg har en aktiveringskode" og indtaste koden.</p>
+
+        <p>Hvis du på eget initiativ vil i gang med SelfBack, skal du trykke på (køb adgang til SelfBack) og udfylde oplysningerne.</p>
+      </div>
+
+      <div class="slide">
+        <p>Nu er du oprettet og skal i gang med at besvare spørgeskemaer, så SelfBack kan lære dig og dine smerter at kende.</p>
+      </div>
+
+      <div class="slide">
+        <p>God fornøjelse med SelfBack!</p>
+      </div>
+
+    </div>
+
+    <div class="guideKnapper">
+      <button class="guidebtn" id="tilbage">
+        <img src="img/hvidPilVenstre.png" alt="Tilbage">
+      </button>
+
+      <button class="guidebtn" id="frem">
+        <img src="img/hvidPilHøjre.png" alt="Næste">
+      </button>
+    </div>
+
+  </div>
+</div>
             </div>
 
           </div>

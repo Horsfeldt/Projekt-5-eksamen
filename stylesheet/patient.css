@@ -175,6 +175,7 @@ color: #fff;
 .trinBoks{
   flex-direction: column;
   display:flex;
+  justify-content: center;
   width: 90%;
   height: 500px;
   background-color: #23537B;
@@ -196,19 +197,15 @@ color: #fff;
   justify-content: center;  
   align-items: center;
   background-color: #FFFFFF;
-  width: 85%;
-  height: auto;
+  min-width: 85%;
+  max-width: 85%;
+  min-height: 50%;
+  max-height: 50%;
   gap: 20px; 
   border-radius: 5px;
   border:none; 
 }
 
-.side1{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
 
 .guideIndhold p{
   width: 80%;
@@ -219,6 +216,9 @@ color: #fff;
 }
 
 .begyndBtn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: #2F80ED;
   color: #ffffff;
   width: 100px;
@@ -248,8 +248,34 @@ color: #fff;
   border: none;
 }
 
-.progressBar{
-  width: 75%;
-  height: 60px;
+.slide {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
 }
 
+.slide.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.guideKnapper {
+    display: flex;
+}
+
+.guidebtn {
+    cursor: pointer;
+}
+
+.progressBar {
+    width: 85%;
+    height: 35px;
+}
+
+.slideNummer{
+  color: #ffffff;
+}
