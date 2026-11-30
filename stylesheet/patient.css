@@ -40,3 +40,107 @@
   box-sizing: border-box;
   line-height: 1.5;
 }
+
+.trinForTrin{
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.trinBoks{
+  flex-direction: column;
+  display:flex;
+  width: 90%;
+  height: 500px;
+  background-color: #23537B;
+  align-items: center;
+  gap: 5px;
+}
+
+.trinBoks h2{
+  color:#ffffff;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.guideIndhold{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;
+  background-color: #FFFFFF;
+  width: 85%;
+  height: auto;
+  gap: 20px; 
+  border-radius: 5px;
+  border:none; 
+}
+
+.guideIndhold p{
+  width: 80%;
+  height: auto;
+  text-align: center;
+  margin-bottom: 20px;
+  margin: 20px 20px;
+}
+
+.begyndBtn{
+  background-color: #2F80ED;
+  color: #ffffff;
+  width: 100px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+}
+
+.guideKnapper{
+  display: flex;
+  margin-top: 20px;
+  gap: 160px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.guidebtn{
+  justify-content: space-between;
+  width: 70px;
+  height: auto;
+  background-color: #2F80ED;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.faq{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.spgboks{
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  width: 100%;
+  height: 75px;
+  background-color: #F3F6F9;
+}
+
+.spgboks p{
+  width: 80%;
+  height: auto;   
+}
