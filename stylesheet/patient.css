@@ -254,9 +254,21 @@
   border: none;
 }
 
+.komIgangBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2F80ED;
+  color: #ffffff;
+  width: 150px;
+  height: 50px;
+  border-radius: 5px;
+  border: none;
+  margin: 10px auto;
+}
 
-.guidebtn {
-    cursor: pointer;
+.komIgangBtn p {
+  color: #ffffff;
 }
 
 .progressBar {
@@ -268,10 +280,10 @@
   color: #ffffff;
 }
 .faq {
-  with: 100%;
+  width: 100%;
   box-sizing: border-box;
   padding: 40px 0 30px;
-  backround-color: #ffffff;
+  background-color: #ffffff;
   gap: 0;
   font-family: "Open Sans", sans-serif;
 }
@@ -285,7 +297,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  backround-color: #f3f6f9;
+  background-color: #f3f6f9;
   padding: 12px 20px;
   margin-top: 8px;
   box-sizing: border-box;
