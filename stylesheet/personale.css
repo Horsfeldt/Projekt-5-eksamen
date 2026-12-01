@@ -112,10 +112,10 @@
 }
 
 .faq {
-  with: 100%;
+  width: 100%;
   box-sizing: border-box;
   padding: 40px 0 30px;
-  backround-color: #ffffff;
+  background-color: #ffffff;
   gap: 0;
 }
 
@@ -128,7 +128,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  backround-color: #f3f6f9;
+  background-color: #f3f6f9;
   padding: 12px 20px;
   margin-top: 8px;
   box-sizing: border-box;
