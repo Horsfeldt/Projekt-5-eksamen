@@ -188,6 +188,7 @@
 }
 
 .trinBoks h2{
+  margin-top: 10px;
   color:#ffffff;
   text-align: center;
 }
@@ -271,9 +272,9 @@
   color: #ffffff;
 }
 
-.progressBar {
+.progressBar{
     width: 85%;
-    height: 35px;
+    height: 20px;
 }
 
 .slideNummer{
@@ -391,8 +392,4 @@
 html,
 body {
   overflow-x: hidden;
-}
-.progressBar {
-  width: 75%;
-  height: 60px;
 }
