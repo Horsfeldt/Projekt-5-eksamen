@@ -15,7 +15,7 @@
 
 .hvadErSelfBack {
   margin: 0;
-  padding: 40px 20px 48px;
+  padding: 40px 0 48px 0;
   background-color: #f3f6f9;
   width: 100%;
   height: auto;
@@ -39,8 +39,15 @@
   margin-top: 30px;
   width: 230px;
   height: auto;
+  cursor: pointer;
+  border: none;
+  transition-duration: 0.5s;
+  background-color: transparent;
 } 
 
+.laesMere p:hover{
+  color: #2f80ed;
+}
 
 .laesMere img{
   width: 10px;
@@ -87,6 +94,13 @@
   box-sizing: border-box;
   display: flex;
   justify-content: center;
+  align-items: flex-start;
+}
+
+.venstreKolonne img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hoejreKolonne {
@@ -293,6 +307,7 @@
   box-sizing: border-box;
   cursor: pointer;
   gap: 10px;
+  width: 90%;
 }
 
 .faq .spgBoks {
@@ -306,6 +321,7 @@
 .svar {
   display: none;
   padding: 15px 20px;
+  line-height: 1.5;
 }
 
 .svar{
