@@ -15,7 +15,7 @@
 
 .hvadErSelfBack {
   margin: 0;
-  padding: 40px 0 48px 0;
+  padding: 40px 0 40px 0;
   background-color: #f3f6f9;
   width: 100%;
   height: auto;
@@ -24,6 +24,7 @@
   align-items: center;
   flex-direction: column;
   box-sizing: border-box;
+  margin-bottom: 20px;
 }
 
 .hvadErSelfBack h2 {
@@ -67,8 +68,7 @@
   flex-direction: column;
   align-items: center;
   background-color: #ffffff;
-  padding-top: 40px;
-  padding-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 .hurtigtOverblik h2 {
@@ -158,14 +158,14 @@
 .faq {
   width: 100%;
   box-sizing: border-box;
-  padding: 40px 0 30px;
+  padding-bottom: 30px;
   background-color: #ffffff;
   gap: 0;
 }
 
 .faq h2 {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 
 .spgBoks {

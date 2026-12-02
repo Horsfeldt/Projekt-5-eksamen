@@ -188,9 +188,12 @@
   background-color: #23537b;
   align-items: center;
   gap: 5px;
+  padding: 15px 0 20px 0;
 }
 
 .trinBoks h2{
+  width: 80%;
+  height: auto;
   margin-top: 10px;
   color:#ffffff;
   text-align: center;
