@@ -87,6 +87,13 @@
   box-sizing: border-box;
   display: flex;
   justify-content: center;
+  align-items: flex-start;
+}
+
+.venstreKolonne img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hoejreKolonne {
