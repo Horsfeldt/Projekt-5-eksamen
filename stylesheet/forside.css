@@ -32,6 +32,11 @@
   height: auto;
 }
 
+.forsideBoksPers img{
+  width: 50px;
+  height: auto;
+}
+
 .forsideBoks {
   gap: 8px;
   width: 100%;
