@@ -111,6 +111,80 @@
   margin-top: 5px;
 }
 
+/* vejledning af patienter */
+
+.VejledningAfPatienter {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.overtekst h2 {
+  margin: 15px 0px 20px 0px;
+  text-align: center;
+}
+
+.toKolonner {
+  width: 100%;
+  display: flex;
+  gap: 5px;
+}
+
+.venstreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.venstreKolonne img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hoejreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+}
+
+.tekstMedIkon {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 24px;
+  margin-right: 10px;
+}
+
+.lilleIkon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.downloadApp {
+  color: #fff;
+  background-color: #2f80ed;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 200px;
+  height: 45px;
+  margin: 10px 0px 20px 0px;
+}
+
+.venstreKolonne img {
+  width: 90%;
+  object-fit: contain;
+}
+
 .faq {
   width: 100%;
   box-sizing: border-box;
