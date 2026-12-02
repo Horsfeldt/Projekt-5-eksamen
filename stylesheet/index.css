@@ -68,6 +68,7 @@ header {
 }
 
 .navbar {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -77,9 +78,21 @@ header {
 }
 
 .la-bars {
-  margin-left: 15px;
   color: #262626;
   font-size: 32px;
+}
+
+.menu-toggle {
+  margin-left: 15px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+  outline: 2px solid #262626;
+  outline-offset: 4px;
 }
 
 .logoSelfBack {
@@ -189,3 +202,49 @@ footer p {
   margin-right: 10px;  
 }
 
+.burgermenu{
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+  display: none;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  background-color: #e0dfda;
+}
+
+.burgermenu.is-open {
+  display: flex;
+  padding-left: 26px;
+  border-radius: 4px;
+}
+
+.burgermenu a {
+  color: #0c0c0c;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "open sans", sans-serif;
+
+}
+
+.burgermenu a:hover,
+.burgermenu a:focus-visible {
+  text-decoration: underline;
+}
+
+.burgerKnap {
+  background-color: #2f80ed;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  width: 30%;
+  height: 30px;
+  margin: 0 auto;
+  font-family: "open sans", sans-serif;
+  font-weight: bold;
+  
+}
