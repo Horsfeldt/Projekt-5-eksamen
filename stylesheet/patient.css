@@ -33,6 +33,19 @@
   margin: 0 0 24px;
 }
 
+.laesMere{
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  width: 230px;
+  height: auto;
+} 
+
+
+.laesMere img{
+  width: 10px;
+}
+
 .hvadErSelfBack p {
   margin: 0;
   width: 90%;
@@ -97,8 +110,8 @@
 }
 
 .downloadApp {
-color: #fff;
-  background-color: #2F80ED;
+  color: #fff;
+  background-color: #2f80ed;
   border: none;
   font-size: 16px;
   cursor: pointer;
@@ -112,7 +125,7 @@ color: #fff;
   width: 90%;
   object-fit: contain;
 }
-.KlinikNaerDig {
+.SelfBackPåRecept {
   padding: 40px 20px 48px;
   background-color: #f3f6f9;
   display: grid;
@@ -120,18 +133,18 @@ color: #fff;
   gap: 24px;
 }
 
-.KlinikNaerDig h2 {
+.SelfBackPåRecept h2 {
   grid-column: 1 / 3;
   text-align: center;
   margin: 0;
 }
 
-.KlinikNaerDig p {
+.SelfBackPåRecept p {
   margin: 0;
   line-height: 1.5;
 }
 
-.KlinikNaerDig img {
+.SelfBackPåRecept img {
   grid-column: 2;
   grid-row: 2 / 4;
   width: 100%;
@@ -139,30 +152,8 @@ color: #fff;
   object-fit: cover;
 }
 
-.FindKlinikKnap {
-  background-color: #2169c4;
-  font-family: open sans, sans-serif;
-  color: white;
-  padding: 12px 20px;
-  border-radius: 6px;
-  text-align: center;
-  font-weight: bold;
-  justify-self: start;
-  align-self: end;
-}
 
-.FindKlinikKnap:hover,
-.FindKlinikKnap:focus-visible {
-  outline: 3px solid #303953;
-  outline-offset: 4px;
-}
-
-.FindKlinikKnap,
-.FindKlinikKnap:visited {
-  text-decoration: none;
-  color: white;
-}
-.trinForTrin{
+.trinForTrin {
   margin-top: 20px;
   display: flex;
   justify-content: center;
@@ -172,62 +163,67 @@ color: #fff;
   margin-bottom: 20px;
 }
 
-.trinBoks{
+.trinBoks {
   flex-direction: column;
   display:flex;
+  justify-content: center;
+  display: flex;
   width: 90%;
   height: 500px;
-  background-color: #23537B;
+  background-color: #23537b;
   align-items: center;
   gap: 5px;
 }
 
 .trinBoks h2{
+  margin-top: 10px;
   color:#ffffff;
-  display: flex;
-  justify-content: center;
   text-align: center;
 }
 
 
-.guideIndhold{
+.guideIndhold {
   display: flex;
-  flex-direction: column;
-  justify-content: center;  
   align-items: center;
+  justify-content: center;
   background-color: #FFFFFF;
-  width: 85%;
-  height: auto;
+  min-width: 85%;
+  max-width: 85%;
+  min-height: 50%;
+  max-height: 50%;
   gap: 20px; 
-  border-radius: 5px;
-  border:none; 
-}
-
-.side1{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.guideIndhold p{
-  width: 80%;
-  height: auto;
-  text-align: center;
-  margin-bottom: 20px;
-  margin: 20px 20px;
-}
-
-.begyndBtn{
-  background-color: #2F80ED;
-  color: #ffffff;
-  width: 100px;
-  height: 40px;
   border-radius: 5px;
   border: none;
 }
 
-.guideKnapper{
+.slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 90%;
+}
+
+
+.guideBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2F80ED;
+  color: #ffffff;
+  width: 100px;
+  height: 50px;
+  border-radius: 5px;
+  border: none;
+  margin: 10px auto;
+}
+
+.guideBtn p{
+  color: #ffffff;
+}
+
+.guideKnapper {
   display: flex;
   margin-top: 20px;
   gap: 160px;
@@ -238,18 +234,151 @@ color: #fff;
   margin-bottom: 20px;
 }
 
-.guidebtn{
+.guidebtn {
   justify-content: space-between;
   width: 70px;
   height: auto;
-  background-color: #2F80ED;
+  background-color: #2f80ed;
   padding: 5px;
   border-radius: 5px;
   border: none;
 }
 
-.progressBar{
-  width: 75%;
-  height: 60px;
+.komIgangBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2F80ED;
+  color: #ffffff;
+  width: 150px;
+  height: 50px;
+  border-radius: 5px;
+  border: none;
+  margin: 10px auto;
 }
 
+.komIgangBtn p {
+  color: #ffffff;
+}
+
+.progressBar{
+    width: 85%;
+    height: 20px;
+}
+
+.slideNummer{
+  color: #ffffff;
+}
+.faq {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 0 30px;
+  background-color: #ffffff;
+  gap: 0;
+  font-family: "Open Sans", sans-serif;
+}
+
+.faq h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.spgBoks {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f3f6f9;
+  padding: 12px 20px;
+  margin-top: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.faq .spgBoks {
+  background-color: #f3f6f9;
+}
+
+.spgBoks img {
+  width: 20px;
+}
+
+.svar {
+  display: none;
+  padding: 15px 20px;
+}
+
+.svar{
+  background-color: #f3f6f9;
+  margin: 0;
+}
+
+#popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+#popup .popup-boks {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  width: 80%;
+  max-width: 400px;
+  height: fit-content;
+  padding: 30px;
+  box-sizing: border-box;
+  background-color: #eef0f3;
+  text-align: center;
+}
+
+#popup img {
+  max-width: 100%;
+  height: auto;
+}
+
+#popup .downloadIkon {
+  width: 80px;
+  margin-bottom: 30px;
+}
+
+#popup .stjerner {
+  width: 150px;
+  vertical-align: middle;
+}
+
+#popup .rating {
+  position: relative;
+  top: 1px;
+}
+
+#popup .butik {
+  width: 125px;
+  margin-top: 10px;
+}
+
+#popup h2 {
+  font-size: 24px;
+}
+
+#popup p {
+  font-size: 16px;
+  margin: 0px;
+}
+
+#popup a {
+  text-decoration: none;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}

@@ -6,12 +6,14 @@
     <title>Patient</title>
     <script src="js/index.js" defer></script>
     <script src="js/faq.js" defer> </script>
+    <script src="js/trinForTrin.js" defer></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css"
     />
     <link rel="stylesheet" href="stylesheet/index.css" />
     <link rel="stylesheet" href="stylesheet/patient.css" />
+    <script src="js/appPopUp.js" defer></script>
   </head>
   <body>
     <header>
@@ -64,7 +66,7 @@
           </div>
         </div>
       </div>
-      <div class="hvadErSelfBack">
+      <div class="hvadErSelfBack" onclick="visSvar('svar6')">
         <h2>Hvad er SelfBack?</h2>
         <p>
           SelfBack er en app, der hjælper dig med at håndtere dine rygsmerter i
@@ -72,7 +74,29 @@
           kan hjælpe dig med at håndtere og lindre dine smerter og få større
           tryghed ved at bevæge dig.
         </p>
+        <div class="laesMere">
+           <p><strong>Læs mere om SelfBack</strong></p>
+           <img src="img/arrow.png" alt="Læs mere">
+        </div>
       </div>
+        <p class="svar" id="svar6"><strong>Aktiv del i håndteringen af dine rygsmerter</strong><br>
+Med SelfBack får du et digitalt redskab, der støtter dig i at tage aktiv del i dit eget behandlingsforløb. Du får viden om dine rygsmerter og en bedre forståelse af, hvordan du selv kan håndtere dem.
+Med SelfBack har du altid din personlige plan lige ved hånden. Du bestemmer selv, hvornår og hvor du vil udføre dine øvelser, så du nemt kan tilpasse dit forløb til din hverdag.<br><br>
+<strong>Motivationen og følg din udvikling</strong><br>
+Det kan være udfordrende at fastholde nye vaner i en travl hverdag. SelfBack gør det enkelt og motiverende at følge din personlige plan. Du kan holde styr på dine daglige aktiviteter, følge dine fremskridt og modtage belønninger for din indsats. På den måde kan du gøre arbejdet med dine rygsmerter til en positiv del af din hverdag.<br><br>
+<strong>Baseret på forskning og ekspertviden</strong><br>
+SelfBack er udviklet på baggrund af videnskabelig forskning og anbefalinger fra eksperter inden for behandling af lænderygsmerter. Appen fungerer som et supplement til din behandling, så du også kan arbejde med dine rygsmerter mellem konsultationerne hos din behandler.
+Effekten af SelfBack er undersøgt gennem et klinisk studie. SelfBack har givet følgende resultater:
+38 % reduktion i det gennemsnitlige ugentlige smerteniveau.
+42 % forbedring i den fysiske funktionsevne.
+39 % reduktion i det højeste oplevede smerteniveau.<br><br>
+<strong>En app, du kan føle dig tryg ved</strong><br>
+SelfBack er CE-mærket medicinsk udstyr i klasse I og er anbefalet af Nævnet for Sundhedsapps under Lægemiddelstyrelsen. Du kan desuden finde appen på sundhed.dk.
+Appen er udviklet med fokus på sikkerhed, kvalitet og beskyttelse af dine personlige oplysninger og er tilgængelig på otte forskellige sprog.<br><br>
+<strong>Er SelfBack noget for dig?</strong><br>
+SelfBack henvender sig til voksne med uspecifikke lænderygsmerter, som ønsker at blive bedre til selv at håndtere deres smerter og skabe gode vaner i hverdagen.
+Appen erstatter ikke en sundhedsfaglig vurdering eller nødvendig behandling. Tal med din læge eller behandler om, hvorvidt SelfBack er en relevant løsning for dig.
+</p>
       
 <!-- se appen i brug -->
 
@@ -118,91 +142,162 @@
             </div>
           </div>
         </div>
-        <button class="downloadApp">Download appen</button>
+
+        <button class="downloadApp" onclick="downloadApp()">Download appen</button>
+      <div id="popup" onclick="lukPopup()">
+      <div class="popup-boks">
+        <img src="img/downloadIkon.webp" alt="download ikon" class="downloadIkon">
+        <h2>Download vores app!</h2>
+        <p>Findes på ios og android</p>
+        <p><img src="img/stjernerIkon.webp" alt="4,5 stjerner" class="stjerner"> <span class="rating">(4,5)</span></p>
+        <br>
+        
+        <a href="https://apps.apple.com/dk/app/selfback/id1599252333" target="_blank">
+          <img src="img/appStoreIkon.webp" alt="Download on the App Store" class="butik">
+        </a>
+
+        <a href="https://play.google.com/store/apps/details?id=dk.selfback.selfback" target="_blank">
+          <img src="img/googlePlayIkon.webp" alt="Download on Google Play" class="butik">
+        </a>
+
+      </div>
       </div> 
 
 
-      <div class="KlinikNaerDig">
-        <h2>Klinikker nær dig</h2>
+      <div class="SelfBackPåRecept">
+        <h2>Få SelfBack på recept</h2>
         <p>
-          Tag første skridt imod en hverdag med færre rygsmerter <br> <br> Find klinikker nær dig, der henviser til SelfBack, og få appen gratis
+          Tag første skridt imod en hverdag med færre rygsmerter <br> <br> Book en tid hos din læge og få SelfBack gratis. <br> <br> Uden SelfBack på recept koster et abonnement 249,- pr. måned. 
         </p>
-        <img src="img/kliniknaerdig.png" alt="">
-        <a class="FindKlinikKnap" href="https://selfback.app/find-klinik">Find klinik her</a>
+        <img src="img/Patientbillede.png" alt="">
       </div>
 
-          <div class="trinForTrin">
-            <div class="trinBoks">
-              <h2>Kom i gang med at bruge SelfBack trin for trin</h2>
+         
+<div class="trinForTrin">
+  <div class="trinBoks">
 
-              <progress class="progressBar" value="0" max="100">0%</progress>
+    <h2>Kom i gang med at bruge SelfBack trin for trin</h2>
 
-              <p> temp indhold</p>
+    <progress class="progressBar" value="0" max="100"></progress>
 
-              <div class="guideIndhold">
-                <div class="side1">
-                  <p>Åben SelfBack på din telefon og tryk herefter på knappen</p>
-                  <button class="begyndBtn">Begynd</button>
-                  <p>For at komme igang på med at bruge SelfBack</p>
-               </div>
+    <p class="slideNummer"></p>
 
+    <div class="guideIndhold">
 
-
-              </div>
-
-
-
-
-              <div class="guideKnapper">
-                <button class="guidebtn"><img src="img/hvidPilVenstre.png" alt="Tilbage"></button>
-                <button class="guidebtn"><img src="img/hvidPilHøjre.png" alt="Næste"></button>
-              </div>
-
-
-            </div>
-
+      <div class="slide">
+        <p>Åbn SelfBack på din telefon og tryk herefter på knappen</p>
+          <div class="guideBtn">
+            <p>Begynd</p>
           </div>
-<div class="faq">
-           <button>
-              <div class="spgboks">
-                <p class="spg">Hvad er SelfBack, og hvordan kan det hjælpe mig med mine rygsmerter?</p>
-                <div class="svar1" style="display: none;">
-                  <p> SelfBack er en app, der hjælper dig med at håndtere dine rygsmerter i hverdagen. Appen giver dig personligt tilpassede råd og øvelser, som kan hjælpe dig med at håndtere og lindre dine smerter og få større tryghed ved at bevæge dig.</p>
-                </div>
-                <img src="img/arrow.png" alt="pil">
-              </div>
-            </button>
-            
-            <button>
-              <div class="spgboks">
-                <p class="spg">Hvordan fungerer SelfBack, og hvordan bruger jeg appen?</p>
-                <img src="img/arrow.png" alt="pil">
-              </div>
-            </button>
 
-            <button>
-              <div class="spgboks">
-                <p class="spg">Hvor ofte skal jeg bruge SelfBack for at få det bedste udbytte?</p>
-                <img src="img/arrow.png" alt="pil">
-              </div>
-            </button>
-            
-            <button>
-              <div class="spgboks">
-                <p class="spg">Er øvelserne i SelfBack sikre for mig, og hvad skal jeg gøre, hvis jeg oplever flere smerter undervejs?</p>
-                <img src="img/arrow.png" alt="pil">
-              </div>
-            </button>
+        <p>For at komme i gang med at bruge SelfBack</p>
+      </div>
 
-            <button>
-               <div class="spgboks">
-                    <p class="spg" >Hvor lang tid går der, før jeg kan forvente at mærke en forbedring af mine rygsmerter?</p>
-                    <img src="img/arrow.png" alt="pil">
-               </div>
-            </button>
+      <div class="slide">
+        <p>Download SelfBack på din telefon</p>
+      </div>
+
+      <div class="slide">
+        <p>Vælg din region og tryk</p>
         
+        <div class="guideBtn">
+          <p>fortsæt</p>  
+        </div>
+      </div>
 
-        </main>
+      <div class="slide">
+        <p>Indtast dit telefonnummer, bekræft at du har læst vilkår og betingelser, og tryk</p>
+      
+        <div class="guideBtn">
+          <p>næste</p>  
+      </div>
+      </div>
+
+      <div class="slide">
+        <p>Indtast den 6-cifrede kode, du modtager på SMS</p>
+      </div>
+
+      <div class="slide">
+        <p>Nu er du ankommet til forsiden. Scroll ned i bunden til afsnittet "Aktiver din SelfBack-konto", og tryk på</p>
+
+        <div class="komIgangBtn">
+          <p>Kom godt i gang</p>  
+        </div>
+      </div>
+
+      <div class="slide">
+        <p>Hvis du er blevet henvist gennem lægen og har fået en aktiveringskode, skal du trykke på "Jeg har en aktiveringskode" og indtaste koden.</p>
+
+        <p>Hvis du på eget initiativ vil i gang med SelfBack, skal du trykke på (køb adgang til SelfBack) og udfylde oplysningerne.</p>
+      </div>
+
+      <div class="slide">
+        <p>Nu er du oprettet og skal i gang med at besvare spørgeskemaer, så SelfBack kan lære dig og dine smerter at kende.</p>
+      </div>
+
+      <div class="slide">
+        <p>God fornøjelse med SelfBack!</p>
+      </div>
+
+    </div>
+
+    <div class="guideKnapper">
+      <button class="guidebtn" id="tilbage">
+        <img src="img/hvidPilVenstre.png" alt="Tilbage">
+      </button>
+
+      <button class="guidebtn" id="frem">
+        <img src="img/hvidPilHøjre.png" alt="Næste">
+      </button>
+    </div>
+
+  </div>
+</div>
+
+            <div class="faq">
+              <h2>FAQ</h2>
+              <div class="spgBoks" onclick="visSvar('svar1')">
+                <p><strong>Hvad er SelfBack, og hvordan kan det hjælpe mig med mine rygsmerter?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar1">SelfBack er en forskningsbaseret app, der hjælper dig med at håndtere dine lænderygsmerter. Gennem personligt tilpassede øvelser, gode råd og viden om rygsmerter kan appen hjælpe dig med at lindre dine smerter og blive mere tryg ved at bevæge dig.</p>
+              
+
+
+              <div class="spgBoks" onclick="visSvar('svar2')">
+                <p><strong>Hvordan fungerer SelfBack, og hvordan bruger jeg appen?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar2">Du besvarer en række spørgsmål om dine rygsmerter, dit aktivitetsniveau og din hverdag. På baggrund af dine svar udarbejder SelfBack en personlig plan, som løbende tilpasses dine behov og din udvikling.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar3')">
+                <p><strong>Hvor ofte skal jeg bruge SelfBack for at få det bedste udbytte?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar3">For at få det bedste udbytte anbefales det, at du bruger appen 3-7 dage om ugen og følger din personlige plan. Du kan tilpasse aktiviteterne til hvor meget tid du har i din hverdag.</p>
+
+
+              <div class="spgBoks" onclick="visSvar('svar4')">
+                <p><strong>Er øvelserne i SelfBack sikre for mig, og hvad skal jeg gøre, hvis jeg oplever flere smerter undervejs?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar4">Øvelserne er udviklet på baggrund af forskning og ekspertviden og tilpasses dine behov. Let ømhed kan være naturligt, men hvis dine smerter forværres betydeligt, bør du kontakte din læge eller behandler.</p>
+              
+
+
+              <div class="spgBoks" onclick="visSvar('svar5')">
+                <p><strong>Hvor lang tid går der, før jeg kan forvente at mærke en forbedring af mine rygsmerter?</strong></p>
+                <img src="img/arrow.png" alt="pil">
+              </div>
+              <p class="svar" id="svar5">Det varierer fra person til person. Nogle oplever forbedringer efter få uger, mens andre har brug for længere tid. Det vigtigste er, at du følger din plan regelmæssigt og giver kroppen tid til at tilpasse sig.</p>
+              </div>
+              
+
+
+
+
+
 
         <footer>
           <div class="footer-content">
