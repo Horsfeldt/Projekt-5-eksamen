@@ -119,51 +119,59 @@
 
 /* vejledning af patienter */
 
-.VejledningAfPatienter {
+.seAppenIBrug {
   width: 100%;
   height: auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
 }
 
+.overtekst {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  width: 100%;
+  height: auto;
+  text-align: center;
+  padding-bottom: 20px;
+}
 
 .overtekst h2 {
-  margin: 20px 0px 20px 0px;
-  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
 }
 
 .toKolonner {
   width: 100%;
-  display: flex;
   gap: 5px;
 }
 
 .venstreKolonne {
-  width: 50%;
-  box-sizing: border-box;
   display: flex;
+  width: 100%;
+  height: auto;
   justify-content: center;
-  align-items: flex-start;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .venstreKolonne img {
-  width: 100%;
-  height: auto;
-  display: block;
+  width: 200px;
+  height: 500px;
 }
 
 .hoejreKolonne {
-  width: 50%;
-  box-sizing: border-box;
+  width: 100%;
+  height: auto;
 }
 
 .tekstMedIkon {
   display: flex;
-  align-items: flex-start;
   gap: 15px;
+  margin-bottom: 24px;
   margin-right: 10px;
+  margin-left: 30px;
 }
 
 .lilleIkon {
