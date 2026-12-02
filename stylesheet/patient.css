@@ -15,7 +15,7 @@
 
 .hvadErSelfBack {
   margin: 0;
-  padding: 40px 20px 48px 0;
+  padding: 40px 0 48px 0;
   background-color: #f3f6f9;
   width: 100%;
   height: auto;
@@ -313,6 +313,7 @@
 .svar {
   display: none;
   padding: 15px 20px;
+  line-height: 1.5;
 }
 
 .svar{
