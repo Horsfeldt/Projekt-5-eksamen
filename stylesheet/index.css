@@ -210,7 +210,9 @@ footer p {
   width: 9px;
   vertical-align: middle;
   margin-right: 6px;
-.burgermenu{
+}
+
+.burgermenu {
   position: absolute;
   top: 100%;
   left: 0;
@@ -236,7 +238,6 @@ footer p {
   font-size: 18px;
   font-weight: bold;
   font-family: "open sans", sans-serif;
-
 }
 
 .burgermenu a:hover,
@@ -254,5 +255,4 @@ footer p {
   margin: 0 auto;
   font-family: "open sans", sans-serif;
   font-weight: bold;
-  
 }
