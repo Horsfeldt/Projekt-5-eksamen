@@ -27,7 +27,7 @@
         </p>
       </div>
 
-        <nav class="navbar">
+      <nav class="navbar">
         <button
           class="menu-toggle"
           aria-label="Åbn menu"
@@ -39,7 +39,9 @@
         </button>
         <div class="burgermenu" id="burgermenu">
           <a href="https://selfback.app/">Selfback-appen</a>
-          <a href="https://selfback.app/forsikringsudbydere">Forsikringsudbydere</a>
+          <a href="https://selfback.app/forsikringsudbydere"
+            >Forsikringsudbydere</a
+          >
           <a href="https://selfback.app/klinikere">Klinikere</a>
           <a href="https://selfback.app/kommuner">Kommuner</a>
           <a href="https://selfback.app/kontakt">Kontakt</a>
@@ -64,7 +66,7 @@
               <img src="img/arrow.png" alt="" class="indholdsPil" /> Det
               vigtigste information
             </p>
-            <p onclick="rulTil('faq')">
+            <p onclick="rulTil('vejledning')">
               <img src="img/arrow.png" alt="" class="indholdsPil" /> Sådan
               vejleder du patienter i SelfBack
             </p>
@@ -232,30 +234,47 @@
         </ul>
       </section>
 
-      <div class="VejledningAfPatienter">
+      <div class="VejledningAfPatienter" id="vejledning">
         <div class="overtekst">
           <h2>Sådan vejleder du patienter i SelfBack</h2>
         </div>
 
         <div class="toKolonner">
           <div class="venstreKolonne">
-              <img src="/img/Selfbackscreenshot.png" alt="screenshot af selfback app">
+            <img
+              src="/img/Selfbackscreenshot.png"
+              alt="screenshot af selfback app"
+            />
           </div>
 
           <div class="hoejreKolonne">
             <div class="tekstMedIkon">
-              <img src="img/telefonikon.webp" alt="Telefon symbol" class="lilleIkon" />
+              <img
+                src="img/telefonikon.webp"
+                alt="Telefon symbol"
+                class="lilleIkon"
+              />
               <div>
                 <p><strong>Fortæl kort om SelfBack</strong></p>
-                <p>Forklar, at det er en digital, CE-mærket løsning med øvelser, viden og råd, der kan hjælpe ved rygsmerter.</p>
+                <p>
+                  Forklar, at det er en digital, CE-mærket løsning med øvelser,
+                  viden og råd, der kan hjælpe ved rygsmerter.
+                </p>
               </div>
             </div>
 
             <div class="tekstMedIkon">
-              <img src="img/henvisikon.webp" alt="Henvis symbol" class="lilleIkon" />
+              <img
+                src="img/henvisikon.webp"
+                alt="Henvis symbol"
+                class="lilleIkon"
+              />
               <div>
                 <p><strong>Vis hvor patienten kan læse mere</strong></p>
-                <p>Henvis til SelfBacks patientside eller til Sundhed.dk, hvor patienten kan læse mere.</p>
+                <p>
+                  Henvis til SelfBacks patientside eller til Sundhed.dk, hvor
+                  patienten kan læse mere.
+                </p>
               </div>
             </div>
 
@@ -263,13 +282,15 @@
               <img src="img/lægeikon.png" alt="Læge symbol" class="lilleIkon" />
               <div>
                 <p><strong>Henvis patienten videre til lægen</strong></p>
-                <p>Lægen vurderer, om SelfBack er relevant for den enkelte patient, og igangsætter forløbet.</p>
+                <p>
+                  Lægen vurderer, om SelfBack er relevant for den enkelte
+                  patient, og igangsætter forløbet.
+                </p>
               </div>
-            </div>
-                        
             </div>
           </div>
         </div>
+      </div>
 
       <div class="faq" id="faq">
         <h2>FAQ</h2>
