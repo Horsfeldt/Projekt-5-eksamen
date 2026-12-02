@@ -198,3 +198,39 @@
   background-color: #f3f6f9;
   margin: 0;
 }
+
+
+@media screen and (min-width: 996px) {
+
+    .forsideHero{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 100px;
+    text-align: left;
+    width: auto;
+  }
+
+  .forsideHero-text{
+    text-align: left;
+  }
+
+
+  .SelfBackikonsultationer p, img {
+   display: flex;
+   flex-direction: column;
+  }
+
+  .SelfBackikonsultationer img {
+    width: 300px;
+    height: auto;
+  }
+
+  
+
+
+
+
+}
+
+
