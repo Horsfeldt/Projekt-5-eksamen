@@ -12,6 +12,7 @@
     />
     <link rel="stylesheet" href="stylesheet/index.css" />
     <link rel="stylesheet" href="stylesheet/personale.css" />
+    <script src="js/indholdsfortegnelse.js" defer></script>
   </head>
   <body>
     <header>
@@ -55,14 +56,29 @@
         <div class="forsideHero">
           <div class="forsideHero-text">
             <h1>Klinikpersonale</h1>
-            <p>>Hvad er SelfBack?</p>
-            <p>>Det vigtigste information</p>
-            <p>>Sådan vejleder du patienter i SelfBack</p>
-            <p>>FAQ</p>
+            <p onclick="rulTil('hvadErSelfBack')">
+              <img src="img/arrow.png" alt="" class="indholdsPil" /> Hvad er
+              SelfBack?
+            </p>
+            <p onclick="rulTil('overblik')">
+              <img src="img/arrow.png" alt="" class="indholdsPil" /> Det
+              vigtigste information
+            </p>
+            <p onclick="rulTil('faq')">
+              <img src="img/arrow.png" alt="" class="indholdsPil" /> Sådan
+              vejleder du patienter i SelfBack
+            </p>
+            <p onclick="rulTil('faq')">
+              <img src="img/arrow.png" alt="" class="indholdsPil" /> FAQ
+            </p>
           </div>
         </div>
       </div>
-      <div class="hvadErSelfBack" onclick="visSvar('svar6')">
+      <div
+        class="hvadErSelfBack"
+        id="hvadErSelfBack"
+        onclick="visSvar('svar6')"
+      >
         <h2>Hvad er SelfBack?</h2>
         <p>
           SelfBack er en app, der hjælper patienter der døjer med
@@ -71,42 +87,54 @@
           formålet om at lindre smerter, øge tryghed og blive mere fysisk
           aktive.
         </p>
-          <div class="laesMere">
-           <p><strong>Læs mere om SelfBack</strong></p>
-           <img src="img/arrow.png" alt="Læs mere">
+        <div class="laesMere">
+          <p><strong>Læs mere om SelfBack</strong></p>
+          <img src="img/arrow.png" alt="Læs mere" />
         </div>
       </div>
-            <p class="svar" id="svar6">
-              <strong>Behandling med dokumenteret effekt</strong><br>
-SelfBack er udviklet på et forskningsbaseret grundlag og fungerer som et supplement til den eksisterende behandling af patienter med uspecifikke lænderygsmerter. Formålet er at styrke patientens egenmestring og give patienten bedre forudsætninger for at tage aktiv del i sit eget behandlingsforløb.
-Effekten af SelfBack er undersøgt gennem et randomiseret kontrolleret studie (RCT). SelfBack har givet følgende resultater:
-38 % reduktion i det gennemsnitlige ugentlige smerteniveau.
-42 % forbedring i det fysiske funktionsniveau.
-39 % reduktion i det højeste oplevede smerteniveau.<br><br>
-<strong>Et supplement til den kliniske praksis</strong><br>
-Med patientens tilladelse kan man følge deres patienters fremskridt. Dette giver mulighed for at følge patientens udvikling mellem konsultationerne og understøtte en mere målrettet opfølgning.
-SelfBack har desuden en højere brugerfastholdelse sammenlignet med branchegennemsnittet for sundhedsapps, hvilket kan bidrage til kontinuitet i behandlingsforløbet.
-Appen er tilgængelig på forskellige sprog, hvilket giver flere patienter mulighed for at tilgå deres egenmestringsprogram på deres modersmål.<br><br>
-<strong>Faglig anerkendelse og anbefaling</strong><br>
-SelfBack er anbefalet af Nævnet for Sundhedsapps under Lægemiddelstyrelsen og kan findes på sundhed.dk. Den faglige anbefaling understøtter appens relevans som et digitalt sundhedsredskab i behandlingen af patienter med lænderygsmerter.<br><br>
-<strong>Kvalitet og patientsikkerhed</strong><br>
-SelfBack er CE-mærket og klassificeret som medicinsk udstyr i klasse I i henhold til EU's forordning om medicinsk udstyr (MDR).
-CE-mærkningen er producentens erklæring om, at produktet lever op til de gældende europæiske krav til sikkerhed og ydeevne for medicinsk udstyr.
-SelfBack er udviklet med fokus på klinisk evaluering, kvalitetssikring, brugervenlighed, risikostyring og beskyttelse af patienternes personoplysninger.<br><br>
-<strong>UDI-DI: 05700002230614</strong><br>
-SelfBack er i overensstemmelse med følgende standarder og krav:
-Klinisk evaluering
-IEC 62304:2006 - Software til medicinsk udstyr
-IEC 62366-1:2015 - Brugervenlighed
-ISO 13485:2016 - Kvalitetsledelse
-ISO 14971:2019 - Risikostyring
-GDPR - Beskyttelse af personoplysninger
-Læs mere om den vidskablige dokumentation på:  https://selfback.app/forsikringsudbydere
+      <p class="svar" id="svar6">
+        <strong>Behandling med dokumenteret effekt</strong>
+        SelfBack er udviklet på et forskningsbaseret grundlag og fungerer som et
+        supplement til den eksisterende behandling af patienter med uspecifikke
+        lænderygsmerter. Formålet er at styrke patientens egenmestring og give
+        patienten bedre forudsætninger for at tage aktiv del i sit eget
+        behandlingsforløb. Effekten af SelfBack er undersøgt gennem et
+        randomiseret kontrolleret studie (RCT). SelfBack har givet følgende
+        resultater: 38 % reduktion i det gennemsnitlige ugentlige smerteniveau.
+        42 % forbedring i det fysiske funktionsniveau. 39 % reduktion i det
+        højeste oplevede smerteniveau.<br /><br />
+        <strong>Et supplement til den kliniske praksis</strong>
+        Med patientens tilladelse kan man følge deres patienters fremskridt.
+        Dette giver mulighed for at følge patientens udvikling mellem
+        konsultationerne og understøtte en mere målrettet opfølgning. SelfBack
+        har desuden en højere brugerfastholdelse sammenlignet med
+        branchegennemsnittet for sundhedsapps, hvilket kan bidrage til
+        kontinuitet i behandlingsforløbet. Appen er tilgængelig på forskellige
+        sprog, hvilket giver flere patienter mulighed for at tilgå deres
+        egenmestringsprogram på deres modersmål.<br /><br />
+        <strong>Faglig anerkendelse og anbefaling</strong>
+        SelfBack er anbefalet af Nævnet for Sundhedsapps under
+        Lægemiddelstyrelsen og kan findes på sundhed.dk. Den faglige anbefaling
+        understøtter appens relevans som et digitalt sundhedsredskab i
+        behandlingen af patienter med lænderygsmerter.<br /><br />
+        <strong>Kvalitet og patientsikkerhed</strong>
+        SelfBack er CE-mærket og klassificeret som medicinsk udstyr i klasse I i
+        henhold til EU's forordning om medicinsk udstyr (MDR). CE-mærkningen er
+        producentens erklæring om, at produktet lever op til de gældende
+        europæiske krav til sikkerhed og ydeevne for medicinsk udstyr. SelfBack
+        er udviklet med fokus på klinisk evaluering, kvalitetssikring,
+        brugervenlighed, risikostyring og beskyttelse af patienternes
+        personoplysninger.<br /><br />
+        <strong>UDI-DI: 05700002230614</strong>
+        SelfBack er i overensstemmelse med følgende standarder og krav: Klinisk
+        evaluering IEC 62304:2006 - Software til medicinsk udstyr IEC
+        62366-1:2015 - Brugervenlighed ISO 13485:2016 - Kvalitetsledelse ISO
+        14971:2019 - Risikostyring GDPR - Beskyttelse af personoplysninger Læs
+        mere om den vidskablige dokumentation på:
+        https://selfback.app/forsikringsudbydere
+      </p>
 
-
-            </p>
-
-      <section class="hurtigtOverblik">
+      <section class="hurtigtOverblik" id="overblik">
         <h2>Hurtigt overblik over det vigtigste, du skal vide om SelfBack</h2>
 
         <ul class="overblikListe">
@@ -204,48 +232,7 @@ Læs mere om den vidskablige dokumentation på:  https://selfback.app/forsikring
         </ul>
       </section>
 
-      <!-- vejledning af patienter -->
-
-      <div class="VejledningAfPatienter">
-        <div class="overtekst">
-          <h2>Sådan vejleder du patienter i SelfBack</h2>
-        </div>
-
-        <div class="toKolonner">
-          <div class="venstreKolonne">
-              <img src="/img/Selfbackscreenshot.png" alt="screenshot af selfback app">
-          </div>
-
-          <div class="hoejreKolonne">
-            <div class="tekstMedIkon">
-              <img src="img/telefonikon.webp" alt="Telefon symbol" class="lilleIkon" />
-              <div>
-                <p><strong>Fortæl kort om SelfBack</strong></p>
-                <p>Forklar, at det er en digital, CE-mærket løsning med øvelser, viden og råd, der kan hjælpe ved rygsmerter.</p>
-              </div>
-            </div>
-
-            <div class="tekstMedIkon">
-              <img src="img/henvisikon.webp" alt="Henvis symbol" class="lilleIkon" />
-              <div>
-                <p><strong>Vis hvor patienten kan læse mere</strong></p>
-                <p>Henvis til SelfBacks patientside eller til Sundhed.dk, hvor patienten kan læse mere.</p>
-              </div>
-            </div>
-
-            <div class="tekstMedIkon">
-              <img src="img/lægeikon.png" alt="Læge symbol" class="lilleIkon" />
-              <div>
-                <p><strong>Henvis patienten videre til lægen</strong></p>
-                <p>Lægen vurderer, om SelfBack er relevant for den enkelte patient, og igangsætter forløbet.</p>
-              </div>
-            </div>
-                        
-            </div>
-          </div>
-        </div>
-
-      <div class="faq">
+      <div class="faq" id="faq">
         <h2>FAQ</h2>
         <div class="spgBoks" onclick="visSvar('svar1')">
           <p>
