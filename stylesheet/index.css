@@ -284,4 +284,17 @@ footer p {
     grid-template-columns: auto auto auto auto;
     justify-content: space-between;
   }
+  
+  #burger-icon {
+    display: none;}
+
+  .logoSelfBack {
+    justify-content: flex-start;
+  }
+
+
+  .flag {
+    margin-right: 30px;
+    justify-content: flex-end;}
+    right: 30px;
   }
