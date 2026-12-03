@@ -19,12 +19,12 @@ function visSlide() {
     let progress = (aktueltSlide / (slides.length - 1)) * 100;
     progressBar.value = progress;
 
-    // Vis slide nummer
+
     slideNummer.textContent = 
         "Trin " + aktueltSlide + " af " + (slides.length - 1);
 }
 
-// Gå frem
+
 frem.addEventListener("click", function() {
 
     if (aktueltSlide < slides.length - 1) {
@@ -34,7 +34,7 @@ frem.addEventListener("click", function() {
 
 });
 
-// Gå tilbage
+
 tilbage.addEventListener("click", function() {
 
     if (aktueltSlide > 0) {
@@ -44,6 +44,4 @@ tilbage.addEventListener("click", function() {
 
 });
 
-
-// Start med første slide
 visSlide();

@@ -130,10 +130,12 @@
   border: none;
   font-size: 16px;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 5px;
   width: 200px;
   height: 45px;
   margin: 10px auto 20px auto;
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
 }
 
 .SelfBackPaaRecept {
