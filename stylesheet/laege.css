@@ -202,18 +202,18 @@
 
 @media screen and (min-width: 996px) {
 
-    .forsideHero{
+.forsideHero{
     display: flex;
     align-items: center;
     justify-content: flex-start;
     padding-left: 100px;
     text-align: left;
     width: auto;
-  }
+}
 
-  .forsideHero-text{
-    text-align: left;
-  }
+.forsideHero-text{
+      text-align: left;
+}
 
 .SelfBackikonsultationer h2 {
   grid-row: 1;
@@ -223,7 +223,7 @@
 .SelfBackikonsultationer {
   justify-content: center;
   align-items: center;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 900px;
   grid-template-rows: 1fr 350px;
 }
 
@@ -240,7 +240,6 @@
   .SelfBackikonsultationer p:last-of-type {
   grid-column: 2;
   grid-row: 3;
-
 }
 
   .SelfBackikonsultationer img {
@@ -249,6 +248,7 @@
     grid-row: 2;
     margin-left: 125px;
     margin-top: 600px;
+    padding-bottom: 10px;
   }
 
   
