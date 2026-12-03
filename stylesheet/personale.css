@@ -241,3 +241,69 @@
   background-color: #f3f6f9;
   margin: 0;
 }
+
+
+@media screen and (min-width: 996px) {
+
+  .forsideHero{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 100px;
+    text-align: left;
+    width: auto;
+  }
+
+  .forsideHero-text{
+    text-align: left;
+  }
+
+.hvadErSelfBack{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .hurtigtOverblik{
+    padding-right: 100px;
+    padding-left: 100px;
+  }
+
+    .seAppenIBrug {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .toKolonner {
+  width: 100%;
+  display: flex;
+  gap: 5px;
+}
+
+  .venstreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-right: 200px;
+}
+
+.hoejreKolonne {
+  width: 50%;
+  box-sizing: border-box;
+  padding-right: 100px;
+}
+
+.spgBoks{
+  width: 90%;
+}
+
+.spgBoks p{
+  padding-left: 60px;
+}
+
+}
+

@@ -1,3 +1,5 @@
+
+
 .main-content {
   display: flex;
   flex-direction: column;
@@ -37,10 +39,24 @@
   height: auto;
 }
 
+.forsideBoksPers {
+  display: grid;
+  grid-area: forsidesBoks;
+  
+}
+
 .forsideBoks {
   gap: 8px;
   width: 100%;
   height: auto;
+  display: grid;
+  grid-area: forsidesBoks;
+  
+}
+
+.h2{
+  display: grid;
+  grid-area: h2;
 }
 
 .main-content a{
@@ -59,3 +75,25 @@
   text-align: center;
 }
 
+@media only screen and (min-width: 992px) {
+  
+  .main-content {
+    display: grid;
+    justify-content: center;
+    grid-template-areas:
+      "h2 h2 h2"
+      "forsideBoks forsidesBoks forsidesBoks";
+      justify-items: center;
+      align-items: center;
+    
+    justify-content: space-evenly;
+  }
+
+  .main-content button {
+    width: 400px;
+    height: 350px;
+  }
+
+  
+
+}
