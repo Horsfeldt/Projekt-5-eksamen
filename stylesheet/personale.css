@@ -247,7 +247,13 @@
 }
 
 #svar6 {
-  padding-bottom: 40px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 5% 40px;
+}
+
+#svar6 strong {
+  display: block;
 }
 
 @media screen and (min-width: 996px) {
