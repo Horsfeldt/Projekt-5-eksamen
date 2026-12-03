@@ -213,7 +213,19 @@
 
 .forsideHero-text{
       text-align: left;
+      padding-left: 100px;
 }
+
+.hvadErSelfBack{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .hurtigtOverblik{
+    padding-right: 100px;
+    padding-left: 100px;
+  }
 
 .SelfBackikonsultationer h2 {
   grid-row: 1;
@@ -251,7 +263,9 @@
     padding-bottom: 10px;
   }
 
-  
+  .spgBoks{
+  width: 90%;
+}
 
 
 
