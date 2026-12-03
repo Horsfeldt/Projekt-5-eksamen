@@ -184,6 +184,10 @@
   margin: 0;
 }
 
+.svarBoks{
+  background-color: #f3f6f9;
+}
+
 #svar6 {
   padding-bottom: 40px;
 }

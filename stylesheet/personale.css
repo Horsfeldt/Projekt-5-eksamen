@@ -242,6 +242,10 @@
   margin: 0;
 }
 
+.svarBoks{
+  background-color: #f3f6f9;
+}
+
 #svar6 {
   padding-bottom: 40px;
 }
@@ -302,16 +306,4 @@
   .spgBoks {
     width: 90%;
   }
-
-  .spgBoks p {
-    padding-left: 60px;
-  }
-  .spgBoks{
-  width: 90%;
-}
-
-.svar{
-  width: 1328px;
-}
-
 }
