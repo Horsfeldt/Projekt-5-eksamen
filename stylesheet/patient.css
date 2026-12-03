@@ -124,6 +124,7 @@
 }
 
 .downloadApp {
+  display: block;
   color: #fff;
   background-color: #2f80ed;
   border: none;
@@ -132,7 +133,7 @@
   border-radius: 4px;
   width: 200px;
   height: 45px;
-  margin: 10px 0px 20px 0px;
+  margin: 10px auto 20px auto;
 }
 
 .SelfBackPaaRecept {
@@ -326,7 +327,7 @@
   margin: 0;
 }
 
-.svarBoks{
+.svarBoks {
   background-color: #f3f6f9;
 }
 
@@ -552,9 +553,6 @@ body {
   }
 
   .spgBoks {
-  width: 90%;
+    width: 90%;
+  }
 }
-
-
-}
-
