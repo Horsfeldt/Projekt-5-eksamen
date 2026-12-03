@@ -231,7 +231,7 @@ footer p {
 }
 
 .burgermenu a {
-  color: #0c0c0c;
+  color: #A6A6A6;
   text-decoration: none;
   font-size: 18px;
   font-weight: bold;
@@ -253,6 +253,14 @@ footer p {
   margin: 0 auto;
   font-family: "open sans", sans-serif;
   font-weight: bold;
+}
+
+.desktopNav {
+  display: none;
+}
+
+#burger-knapdesktop {
+  display: none;
 }
 
 
@@ -280,15 +288,43 @@ footer p {
   .div-column2 {
     grid-template-columns: auto auto auto auto;
     justify-content: space-between;}
-  
+
   #burger-icon {
     display: none;}
 
+  .navbar {
+    justify-content: space-between;
+    display: flex;
+    width: 100%;
+    height: 100px;}
+
   .logoSelfBack {
-    justify-content: flex-start;}
+    justify-content: flex-start;
+    order: -1;
+    margin-left: 30px;
+    height: auto;
+    width: 150px;}
 
   .flag {
+    margin-left: 15px;
     margin-right: 30px;
     justify-content: flex-end;
     right: 0px;}
+
+  .navbar a {
+    color: #a6a6a6;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: "open sans", sans-serif;}
+
+  #burger-knapdesktop{
+    display: block;
+    width: 150px;
+    margin: 0 15px;}
+
+      .desktopNav {
+    display: block;
+  }
+
   }
