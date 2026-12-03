@@ -198,6 +198,16 @@
   display: block;
 }
 
+.hvadErSelfBack .laesMere {
+  width: auto;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hvadErSelfBack .laesMere p {
+  width: auto;
+}
+
 @media screen and (min-width: 996px) {
   .forsideHero {
     display: flex;
@@ -224,11 +234,10 @@
     padding-left: 100px;
   }
 
-  /* SelfBack i konsultationer (computer): telefon til venstre, tekst til højre */
   .SelfBackikonsultationer {
     grid-template-columns: 1fr 1fr;
     column-gap: 60px;
-    padding: 40px 100px 48px;
+    padding: 40px calc(90px + 5%) 48px calc(87px + 5%);
   }
 
   .SelfBackikonsultationer h2 {
@@ -243,6 +252,7 @@
     height: 0;
     min-height: 100%;
     object-fit: contain;
+    object-position: left center;
   }
 
   .SelfBackikonsultationer p {

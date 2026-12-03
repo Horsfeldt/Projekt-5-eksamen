@@ -179,6 +179,7 @@
   height: 32px;
   object-fit: contain;
   flex-shrink: 0;
+  margin-top: 6px;
 }
 
 .downloadApp {
@@ -256,6 +257,16 @@
   display: block;
 }
 
+.hvadErSelfBack .laesMere {
+  width: auto;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hvadErSelfBack .laesMere p {
+  width: auto;
+}
+
 @media screen and (min-width: 996px) {
   .forsideHero {
     display: flex;
@@ -288,25 +299,52 @@
     align-items: center;
   }
 
+  .VejledningAfPatienter {
+    margin-top: 40px;
+  }
+
   .toKolonner {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    column-gap: 40px;
     width: 100%;
-    display: flex;
-    gap: 5px;
+    min-height: 400px;
+    padding: 0 max(100px, calc((100% - 1050px) / 2));
+    box-sizing: border-box;
+    margin-top: 30px;
+    margin-bottom: 60px;
   }
 
   .venstreKolonne {
+    position: relative;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 0;
+  }
+
+  .venstreKolonne img {
+    position: absolute;
+    top: 0;
     width: 50%;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    padding-right: 200px;
+    height: 100%;
+    object-fit: contain;
+    object-position: left top;
+  }
+
+  .venstreKolonne img:first-child {
+    left: 0;
+    width: calc(50% - 5px);
+  }
+
+  .venstreKolonne img:last-child {
+    left: calc(50% + 5px);
+    width: calc(50% - 5px);
   }
 
   .hoejreKolonne {
-    width: 50%;
-    box-sizing: border-box;
-    padding-right: 100px;
+    width: 100%;
+    padding: 0;
+    align-self: start;
   }
 
   .spgBoks {
