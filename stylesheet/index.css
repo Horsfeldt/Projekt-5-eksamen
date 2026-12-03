@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Roboto:wght@700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -367,11 +369,11 @@ footer p {
     }
   }
 
-  .svarBoks{
-  width: 90%;
+  .svarBoks {
+    width: 90%;
   }
 
-  .svarBoks p{
+  .svarBoks p {
     width: 90%;
   }
 }
