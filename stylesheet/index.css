@@ -263,29 +263,61 @@ footer p {
 
 @media only screen and (min-width: 992px) {
   footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 300px;
+    display: block;
+    height: auto;
+    padding: 4.2% 0 6%;
   }
 
-  .footer-content {
-    display: flex;
-    flex-direction: row;
-    width: 90%;
+  footer .footer-content {
+    display: grid;
+    grid-template-columns: 29% 17.75% 17.75% 17.75% 17.75%;
+    width: 79.4%;
+    max-width: none;
+    margin: 0 auto;
     height: auto;
   }
 
-  .div-column1 {
-    grid-template-columns: auto;
-    width: 40%;
-    height: 100px;
+  footer .div-column1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: auto;
+    height: auto;
+    margin: 0;
   }
 
-  .div-column2 {
-    grid-template-columns: auto auto auto auto;
-    justify-content: space-between;
+  footer .div-column2 {
+    display: contents;
+  }
+
+  footer .logoSelfBack {
+    width: 40%;
+    margin: 0;
+  }
+
+  footer .social-icons {
+    gap: 12%;
+    margin-left: -10px;
+  }
+
+  footer .la-linkedin,
+  footer .la-facebook,
+  footer .la-facebook-square {
+    font-size: 34px;
+  }
+
+  footer .CEikon {
+    width: 32px;
+  }
+
+  footer .footer-content p {
+    width: auto;
+    line-height: 2.6;
+    font-weight: 300;
+  }
+
+  footer .footer-content strong {
+    font-weight: 700;
   }
 
   #burger-icon {
@@ -330,9 +362,8 @@ footer p {
 
   .desktopNav {
     display: block;
-  #burger-knapdesktop:hover{
-  cursor: pointer;
-}
-
+    #burger-knapdesktop:hover {
+      cursor: pointer;
+    }
   }
 }
