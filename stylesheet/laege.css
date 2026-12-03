@@ -184,6 +184,10 @@
   margin: 0;
 }
 
+.svarBoks{
+  background-color: #f3f6f9;
+}
+
 #svar6 {
   width: 100%;
   box-sizing: border-box;

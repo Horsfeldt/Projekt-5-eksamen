@@ -280,10 +280,10 @@
 .slideNummer {
   color: #ffffff;
 }
+
 .faq {
   width: 100%;
   box-sizing: border-box;
-  padding: 0 0 30px;
   background-color: #ffffff;
   gap: 0;
   font-family: "Open Sans", sans-serif;
@@ -324,6 +324,10 @@
 .svar {
   background-color: #f3f6f9;
   margin: 0;
+}
+
+.svarBoks{
+  background-color: #f3f6f9;
 }
 
 #popup {
@@ -530,13 +534,9 @@ body {
   }
 
   .spgBoks {
-    width: 90%;
-  }
-}
-.spgBoks {
   width: 90%;
 }
 
-.svar {
-  width: 1328px;
+
 }
+
