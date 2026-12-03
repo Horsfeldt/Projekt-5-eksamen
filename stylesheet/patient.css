@@ -418,6 +418,16 @@ body {
     text-align: left;
   }
 
+  .hvadErSelfBack{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .hvadErSelfBack p{
+    width: 100%;
+  }
+
   .seAppenIBrug {
     display: flex;
     flex-direction: column;
@@ -437,11 +447,13 @@ body {
   display: flex;
   justify-content: center;
   align-items: flex-start;
+  padding-right: 330px;
 }
 
 .hoejreKolonne {
   width: 50%;
   box-sizing: border-box;
+  padding-right: 100px;
 }
 
 .SelfBackPaaRecept{
@@ -452,13 +464,12 @@ body {
 }
 
 .SelfBackPaaRecept p{
-  padding-left: 20px;
+  padding-left: 100px;
 }
 
 .SelfBackPaaRecept img {
   width: 250px;
   height: 250px;
-
 }
 
 .guideKnapper{
@@ -474,5 +485,10 @@ body {
   width: 85%;
   height: 50px;
 }
+
+.spgBoks{
+  width: 90%;
+}
+
 
   }

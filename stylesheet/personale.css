@@ -258,6 +258,17 @@
     text-align: left;
   }
 
+.hvadErSelfBack{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .hurtigtOverblik{
+    padding-right: 100px;
+    padding-left: 100px;
+  }
+
     .seAppenIBrug {
     display: flex;
     flex-direction: column;
@@ -277,14 +288,22 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
+  padding-right: 200px;
 }
 
 .hoejreKolonne {
   width: 50%;
   box-sizing: border-box;
+  padding-right: 100px;
 }
 
+.spgBoks{
+  width: 90%;
+}
 
+.spgBoks p{
+  padding-left: 60px;
+}
 
 }
 
