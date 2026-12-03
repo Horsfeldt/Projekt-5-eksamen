@@ -215,9 +215,40 @@
     text-align: left;
   }
 
+.SelfBackikonsultationer h2 {
+  grid-row: 1;
+}
+
+
+.SelfBackikonsultationer {
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 350px;
+}
+
+.SelfBackikonsultationer p{
+  margin-right: 100px;
+}
+
+.SelfBackikonsultationer p:first-of-type {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+
+  .SelfBackikonsultationer p:last-of-type {
+  grid-column: 2;
+  grid-row: 3;
+
+}
+
   .SelfBackikonsultationer img {
-    width: 300px;
+    width: 400px;
     height: auto;
+    grid-row: 2;
+    margin-left: 125px;
+    margin-top: 600px;
   }
 
   
