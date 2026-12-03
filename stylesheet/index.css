@@ -327,4 +327,8 @@ footer p {
     display: block;
   }
 
+  #burger-knapdesktop:hover{
+  cursor: pointer;
+}
+
   }
