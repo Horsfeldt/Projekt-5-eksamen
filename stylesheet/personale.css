@@ -306,4 +306,12 @@
   .spgBoks p {
     padding-left: 60px;
   }
+  .spgBoks{
+  width: 90%;
+}
+
+.svar{
+  width: 1328px;
+}
+
 }

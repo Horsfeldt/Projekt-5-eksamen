@@ -180,9 +180,6 @@
 .svar {
   display: none;
   padding: 15px 20px;
-}
-
-.svar {
   background-color: #f3f6f9;
   margin: 0;
 }
@@ -243,6 +240,17 @@
     grid-row: 2;
     margin-left: -130px;
   }
+  .spgBoks{
+  width: 90%;
+}
+
+.svar{
+  width: 1328px;
+}
+
+
+
+
 
   .spgBoks {
     width: 90%;

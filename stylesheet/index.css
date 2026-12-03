@@ -330,5 +330,9 @@ footer p {
 
   .desktopNav {
     display: block;
+  #burger-knapdesktop:hover{
+  cursor: pointer;
+}
+
   }
 }
