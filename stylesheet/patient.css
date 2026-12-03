@@ -486,9 +486,12 @@ body {
   height: 50px;
 }
 
-.spgBoks{
+  .spgBoks{
   width: 90%;
 }
 
+.svar{
+  width: 1328px;
+}
 
   }
