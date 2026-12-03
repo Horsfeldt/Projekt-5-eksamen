@@ -243,7 +243,13 @@
 }
 
 #svar6 {
-  padding-bottom: 40px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 5% 40px;
+}
+
+#svar6 strong {
+  display: block;
 }
 
 @media screen and (min-width: 996px) {
@@ -306,12 +312,17 @@
   .spgBoks p {
     padding-left: 60px;
   }
-  .spgBoks{
-  width: 90%;
-}
+  .spgBoks {
+    width: 90%;
+  }
 
-.svar{
-  width: 1328px;
-}
+  .svar {
+    width: 90%;
+    box-sizing: border-box;
+  }
 
+  #svar6 {
+    width: 100%;
+    padding: 0 calc(90px + 5%) 40px;
+  }
 }
