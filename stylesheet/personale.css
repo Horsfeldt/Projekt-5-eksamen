@@ -154,11 +154,13 @@
   justify-content: center;
   align-items: center;
   margin-bottom: 20px;
+  gap: 10px;
 }
 
 .venstreKolonne img {
-  width: 200px;
-  height: 500px;
+  width: 35%;
+  height: auto;
+  object-fit: contain;
 }
 
 .hoejreKolonne {
@@ -196,10 +198,6 @@
   font-weight: bold;
 }
 
-.venstreKolonne img {
-  width: 90%;
-  object-fit: contain;
-}
 
 .faq {
   width: 100%;
