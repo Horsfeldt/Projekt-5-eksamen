@@ -367,7 +367,7 @@ body {
   width: auto;
 }
 
-@media screen and (min-width: 996px) {
+@media screen and (min-width: 992px) {
   .forsideHero {
     display: flex;
     align-items: center;
