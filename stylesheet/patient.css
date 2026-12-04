@@ -45,7 +45,7 @@
 }
 
 .laesMere p:hover {
-  color: #2f80ed;
+  color: #216BCB;
 }
 
 .laesMere img {
@@ -126,7 +126,7 @@
 .downloadApp {
   display: block;
   color: #fff;
-  background-color: #2f80ed;
+  background-color: #216BCB;
   border: none;
   font-size: 16px;
   cursor: pointer;
@@ -228,7 +228,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #2f80ed;
+  background-color: #216BCB;
   color: #ffffff;
   width: 100px;
   height: 50px;
@@ -264,7 +264,7 @@
   justify-content: space-between;
   width: 70px;
   height: auto;
-  background-color: #2f80ed;
+  background-color: #216BCB;
   padding: 5px;
   border-radius: 5px;
   border: none;
@@ -274,7 +274,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #2f80ed;
+  background-color: #216BCB;
   color: #ffffff;
   width: 150px;
   height: 50px;
@@ -494,7 +494,7 @@ body {
   .progressBar {
     width: 85%;
     height: 50px;
-    accent-color: #2f80ed;
+    accent-color: #216BCB;
   }
 
   #svar6 {
