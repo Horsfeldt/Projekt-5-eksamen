@@ -204,6 +204,10 @@ footer p {
   cursor: pointer;
 }
 
+.forsideHero-text p:hover {
+  color: #2f80ed;
+}
+
 .indholdsPil {
   width: 9px;
   vertical-align: middle;
@@ -430,6 +434,11 @@ footer p {
     display: block;
     width: 150px;
     margin: 0 15px;
+  }
+
+  #burger-knapdesktop:hover {
+    cursor: pointer;
+    background-color: #23537b;
   }
 
   .desktopNav {

@@ -138,6 +138,10 @@
   font-weight: bold;
 }
 
+.downloadApp:hover {
+  background-color: #23537b;
+}
+
 .SelfBackPaaRecept {
   margin-top: 20px;
   margin-bottom: 20px;
@@ -235,6 +239,10 @@
 
 #frem, #tilbage:hover{
   cursor: pointer;
+}
+
+#tilbage:active, #frem:active{
+  transform: translateY(2px);
 }
 
 .guideBtn p {
