@@ -233,6 +233,10 @@
   margin: 10px auto;
 }
 
+#frem, #tilbage:hover{
+  cursor: pointer;
+}
+
 .guideBtn p {
   color: #ffffff;
 }
