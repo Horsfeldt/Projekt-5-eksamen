@@ -7,7 +7,7 @@ function skiftLaesMere() {
     tekst.textContent = "Læs mindre";
     pil.style.transform = "rotate(180deg)";
   } else {
-    tekst.textContent = "Læs mere om SelfBack";
+    tekst.textContent = "Tryk for at læse mere om SelfBack";
     pil.style.transform = "rotate(0deg)";
   }
 }
