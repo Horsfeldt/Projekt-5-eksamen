@@ -263,6 +263,10 @@ footer p {
   display: none;
 }
 
+.forsideHero-text p {
+  text-decoration: underline;
+}
+
 @media only screen and (min-width: 992px) {
   footer {
     display: block;
